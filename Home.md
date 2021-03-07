@@ -1,1 +1,17 @@
-Welcome to the crypto wiki!
+### [[Cryptocurrency]]
+* [[BitCoin]] 
+* Altcoins : [[Ether]] | [[Litecoin]] | [[XRP]]
+* [[Stablecoin]]: [[USDC]] | [[USDT]] 
+* [[Crypto Exchange]] : [[Coinbase]] | [[Kraken]] | [[Binance]]
+* News: [[Coindesk]]
+
+### Bitcoin
+* [[Bitcoin]] : [[Blockchain]] | [[Mining]] | [[Storage | Bitcoin Storage]] | [[Txns | Bitcoin Transactions]] | [[Wallet]] 
+* Key people: [[Satoshi Nakamoto]]
+* Information: [[Bitcoin Wiki]]
+
+### Fintech
+* [[Nexo]] | [[Celsius Network]] | [[BlockFi]]
+
+### Wallet providers
+* [[Exodus]]
