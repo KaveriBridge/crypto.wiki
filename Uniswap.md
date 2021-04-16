@@ -1,5 +1,5 @@
 ## About
-* Decentralized cryptocurrency exchange
+* Decentralized [[crypto exchange]]
 
 ## Key information
 * Repository	github.com/Uniswap/uniswap-v2-core
