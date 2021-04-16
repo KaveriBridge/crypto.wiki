@@ -1,8 +1,9 @@
 ## Exchanges
 * USA - [[Kraken]], [[Coinbase]], [[Gemini]]
-* India - [[WazirX]], [[BitPolo]]
-* UK - [[Coinfloor]]
 * Other - [[Binance]]
+* UK - [[Coinfloor]]
+* India - [[WazirX]], [[BitPolo]]
+* [[Decentralized exchange]] - [[Uniswap]]
 
 ## Former exchanges
 * [[Mt. Gox]] - A leading exchange, before going bankrupt in 2014 and losing customer's bitcoins.
