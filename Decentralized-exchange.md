@@ -1,6 +1,6 @@
 ## About
 * Decentralized exchanges (DEX)
-* Cryptocurrency exchange 
+* [[Crypto Exchange]] 
 * Direct peer-to-peer cryptocurrency transactions
 * Online securely
 * Without an intermediary
