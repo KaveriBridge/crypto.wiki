@@ -26,6 +26,6 @@
 |Fifth halving	 | 2028	    |850,000 |1.5625 new BTC|328,125 BTC|
 
 ## See also  
-* [[Bitcoin Wallet]]
+* [[Wallet]]
 * [[Cryptocurrency]] : [[BitCoin]] | [[Bitcoin Cash]] | [[Ether]] | [[Litecoin]]
 
