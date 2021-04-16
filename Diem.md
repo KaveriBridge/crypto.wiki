@@ -1,6 +1,6 @@
 ## About
 * Digital currency pushed by Facebook
-* Currency/Network does not exist as of Dec 2020
+* Currency/Network does not exist as of Apr 2021
 * Formerly, Libra
 
 ## See also  
