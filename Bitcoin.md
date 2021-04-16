@@ -27,5 +27,5 @@
 
 ## See also  
 * [[Bitcoin Wallet]]
-* [[Cryptocurrency]] : [[BitCoin]] | [[Bitcoin Cash]] | [[Ether]] | [[Libra]] | [[Litecoin]]
+* [[Cryptocurrency]] : [[BitCoin]] | [[Bitcoin Cash]] | [[Ether]] | [[Litecoin]]
 
