@@ -2,7 +2,8 @@
 * [[BitCoin]] 
 * Altcoins : [[Ether]] | [[Litecoin]] | [[XRP]]
 * [[Stablecoin]]: [[USDC]] | [[USDT]] 
-* [[Crypto Exchange]] : [[Coinbase]] | [[Kraken]] | [[Binance]]
+* [[Crypto Exchange]] : [[Coinbase]] | [[Kraken]] | [[Binance]] 
+* [[DEX|Decentralized Exchange]] : [[Uniswap]]
 * News: [[Coindesk]]
 
 ### Bitcoin
