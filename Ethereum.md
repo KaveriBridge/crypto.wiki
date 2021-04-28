@@ -5,7 +5,7 @@
 ### Eth 2.0 changes
 * Validation: From [[proof-of-work]] (PoW) to [[proof-of-stake]] (PoS)
 * Backward compatiblity: Fully compatible with Eth 1.0
-* Transactions: Upto 100,000 transactions per second, compared to 4.7 TPS (Bitcoin), and 15 TPS (Ethereum).
+* Transactions: Upto 100K transactions per second (TPS) as compared to 4.7 TPS (Bitcoin) and 15 TPS (Ethereum 1.0).
 
 ## See also  
 * [[Ether]]
