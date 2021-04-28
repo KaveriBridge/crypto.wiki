@@ -7,6 +7,9 @@
 * Backward compatiblity: Fully compatible with Eth 1.0
 * Transactions: Upto 100K transactions per second (TPS) as compared to 4.7 TPS (Bitcoin) and 15 TPS (Ethereum 1.0).
 
+### Key people
+* [[Vitalik Buterin]]
+
 ## See also  
 * [[Ether]]
 * [[Bitcoin]]
