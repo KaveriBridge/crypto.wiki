@@ -10,6 +10,14 @@
 ### Key people
 * [[Vitalik Buterin]]
 
+### Hard forks
+#### Berlin Hard Fork 
+* April 2021
+#### London Hard Fork
+* July 2021 (Expected)
+####  Shanghai fork 
+* Oct 2021 (Expected)
+
 ## See also  
 * [[Ether]]
 * [[Bitcoin]]
