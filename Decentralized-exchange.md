@@ -5,5 +5,10 @@
 * Online securely
 * Without an intermediary
 
-## See also
+## Major exchanges
 * [[Uniswap]]
+* [[Sushiswap]]
+* [[Pancakeswap]]
+
+## See also
+* 
