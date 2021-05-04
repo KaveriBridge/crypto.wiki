@@ -1,1 +1,4 @@
-PancakeSwap is a Binance Smart Chain-based DEX
+## About
+* [[Binance Smart Chain]]-based [[DEX]]
+## See also
+* [[Sushiswap]] | [[Uniswap]]
