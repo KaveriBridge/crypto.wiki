@@ -11,7 +11,7 @@
 ## NEXO token
 * Native token of Nexo
 * Total limit: 1 billion tokens
-* Value: $0.50 (Dec, 20)
+* Value: $0.50 (Dec 20), 3.78 (May 21)
 * Benefits - Discounts on interest accumulated on loans, higher interest payments
 * Benefits - 30% of Nexo profits as dividends to NEXO token holders
 
