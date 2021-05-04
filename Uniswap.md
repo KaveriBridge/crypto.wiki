@@ -1,12 +1,13 @@
 ## About
-* Decentralized [[crypto exchange]]
+* [[Ethereum]] based Decentralized [[crypto exchange]]
+
 
 ## Key information
-* Repository	github.com/Uniswap/uniswap-v2-core
+* Repository	https://github.com/Uniswap/uniswap-v2-core
 * Written in	[[Solidity]]
 * Platform	[[Ethereum]]
 * Type	[[Decentralized exchange]]
-* Website	uniswap.org
+* Website	https://uniswap.org
 
 ## Terms
 * Liquidity providers 
