@@ -1,0 +1,1 @@
+A way to use bitcoin on other blockchains.
