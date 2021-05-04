@@ -11,12 +11,11 @@
 * [[Vitalik Buterin]]
 
 ### Hard forks
-#### Berlin Hard Fork 
-* April 2021
-#### London Hard Fork
-* July 2021 (Expected)
-####  Shanghai fork 
-* Oct 2021 (Expected)
+|Fork|Date|Details|
+|-|-|-|
+|Berlin Hard Fork| Apr 21 ||
+|London Hard Fork| Jul 21? ||
+|Shanghai Hard Fork| Oct 21? ||
 
 ## See also  
 * [[Ether]]
